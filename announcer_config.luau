@@ -1,6 +1,6 @@
 return {
     folder  = "QuakeSounds",
-    baseUrl = "",
+    baseUrl = "https://raw.githubusercontent.com/werfdfhg5445/dsfsdfeff/refs/heads/main/announcer_config.luau",
 
     Sounds = {
         firstblood     = "first_blood.mp3",
